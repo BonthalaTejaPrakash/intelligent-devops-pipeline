@@ -77,3 +77,9 @@ All OAuth callbacks have the form `https://YOUR-HOST/api/connect/PROVIDER/callba
 
 Select repositories after authorization. The first sync step is started after selection. The recurring worker drains subsequent pages and retries. The GitHub webhook endpoint is `/api/github/webhook`. Configure a matching GITHUB_WEBHOOK_SECRET and subscribe to workflow events. Sync uses durable database leases, expiring leases and unique run IDs. Uncertain dispatch outcomes require provider inspection before another attempt. Queue concurrency limits simultaneous API dispatch requests. Provider configuration controls the number of active builds.
 
+
+
+## Team Credits
+
+- Bonthala Teja Prakash
+- Lanka Chadwik
